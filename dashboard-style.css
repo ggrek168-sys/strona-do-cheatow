@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+
+:root {
+    --color-dark: #12121e;
+    --color-text: #ffffff;
+    --color-primary: #8a2be2; /* Fioletowy */
+    --color-secondary: #8a2be2; /* Jaśniejszy fiolet */
+    --color-background: #19162c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    min-height: 100vh;
+}
+
+a {
+    color: var(--color-text);
+    text-decoration: none;
+    transition: color 0.1s;
+}
+
+/* --- TOP BAR --- */
+.top-bar {
+    background-color: var(--color-dark);
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+.top-bar a {
+    color: var(--color-secondary);
+    font-weight: 600;
+}
+
+/* --- NAV BAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: var(--color-background);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.logo img {
+    border-radius: 5px;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: var(--color-secondary);
+}
+
+.nav-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-discord {
+    background-color: #5865f2; /* Kolor Discord */
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.btn-theme {
+    background-color: #333;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    display: flex;
+    padding: 80px 50px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 50%;
+    padding-right: 50px;
+}
+
+.version-tag {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.version-badge, .status-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.version-badge {
+    background-color: #8a2be2; /* Zielony */
+    color: white;
+}
+
+.status-badge {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    /* Gradient tekstu */
+    background: linear-gradient(to right, #ffff, #8a2be2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-buttons a {
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    display: inline-block;
+    margin-right: 15px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.hero-buttons a:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background-color: var(--color-secondary);
+    color: var(--color-text);
+}
+
+.btn-secondary {
+    background-color: var(--color-primary);
+    color: var(--color-text);
+}
+
+/* --- CLIENT PREVIEW (Prawy panel) --- */
+.client-preview {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 50px;
+    
+    /* Dodajemy tło gwiazd/lasu */
+    background-image: url('https://www.freeiconspng.com/uploads/stars-png-image-background-12.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.client-window {
+    width: 100%;
+    max-width: 450px;
+    height: 400px; /* Zwiększamy wysokość */
+    border-radius: 15px;
+    margin-top: 30px;
+
+    /* Glassmorphism */
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    
+    overflow: hidden; /* Aby obrazek klienta się mieścił */
+}
+
+.window-header {
+    display: flex;
+    padding: 10px 15px;
+    gap: 7px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.red { background-color: ; }
+.yellow { background-color: ; }
+.green { background-color: #; }
+
+.window-title {
+    color: blueviolet;
+    text-align: center;
+    font-weight: 500;
+    padding-bottom: 10px;
+}
+
+.client-image {
+    padding: 10px;
+}
+
+.client-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    /* Drobny cień, żeby wyglądało na wklejone */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4); 
+}
