@@ -8,6 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // 1. Zamiast pojedynczych zmiennych, tworzymy "bazę" użytkowników
     // To jest Obiekt. Po lewej jest login (klucz), po prawej hasło (wartość).
     const users = {
+        "fabian": "fabian123",
         "grek": "grekgrek1",
         "xforski": "xforski123",
         "user1": "jbh234b2dnbk213",
@@ -39,4 +40,5 @@ document.addEventListener("DOMContentLoaded", () => {
             errorMessage.textContent = "Nieprawidłowa nazwa użytkownika lub hasło.";
         }
     });
+
 });
